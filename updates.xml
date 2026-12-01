@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
-    <version>3.5.7.0</version>
-    <url>https://github.com/xiaotang666/MCPackUpdater/releases/latest/download/MCPackUpdater_v3.5.7.zip</url>
-    <notes>修复窗口左/右/下及下方两个对角的缩放拖拽（对角可抓取范围加大）；移除「检测Mod更新」功能；修复高缩放下窗口尺寸被强制覆盖；清理调试日志</notes>
+    <version>3.5.8.0</version>
+    <url>https://github.com/xiaotang666/MCPackUpdater/releases/latest/download/MCPackUpdater_v3.5.8.zip</url>
+    <notes>修复无法识别 Modrinth .mrpack 导入包的问题（此前误判为不支持的压缩格式）；兼容被二次压缩成「包名/modrinth.index.json」的 mrpack；选择压缩包时可直接看到 .mrpack</notes>
     <mandatory>false</mandatory>
 </item>
